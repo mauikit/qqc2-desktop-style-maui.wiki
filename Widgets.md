@@ -1,0 +1,1 @@
+Guidelines for the use of widgets on the Nomad apps
