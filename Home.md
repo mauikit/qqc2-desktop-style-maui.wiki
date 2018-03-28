@@ -5,4 +5,6 @@ The Nomad HIG aims to have a cohesive design for user interface across the Nomad
 
 The Nomad HIG is based on the Kirigami framework for convergency and makes use Qt Quick Controls 2. 
 
-With the Nomad HIG we expect to give an expected, beautiful and clean UI and UX design that works well on mobile devices and desktops.
+With the Nomad HIG we expect to give an expected, beautiful, clean and convergent UI and UX design that works well on mobile devices and desktops.
+
+![](https://i.imgur.com/img63iT.png)
