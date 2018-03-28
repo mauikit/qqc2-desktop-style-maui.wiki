@@ -86,3 +86,8 @@ The following image illustrates the defined structure:
 
 ![](https://i.imgur.com/ExEr4lq.png)
 
+
+***
+There are different ways to layout the application views content, the following illustration provides some basic examples:
+
+![](https://i.imgur.com/oJPv3G0.png)
