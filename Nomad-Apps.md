@@ -15,7 +15,7 @@ You can create albums, add tags, annotations, share them and edit them.
 
 ***
 
-## <img src="https://i.imgur.com/0uJ0yPr.png" height="32"> VVAVE- Beta [0.1.0]
+## <img src="https://i.imgur.com/0uJ0yPr.png" height="32"> VVAVE - Beta [0.1.0]
 ### Music platform and player
 https://phabricator.kde.org/source/vvave/
 
