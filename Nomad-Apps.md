@@ -17,6 +17,7 @@ You can create albums, add tags, annotations, share them and edit them.
 ## <img src="https://i.imgur.com/0uJ0yPr.png" height="32"> VVAVE
 ### Music platform and player
 http://vvave-stream.kde.org/
+
 https://vvave.kde.org/
 
 Vvave is a new music platform that lets you organize and manage your local music collection, share music information with friends and discover new music.
