@@ -13,9 +13,13 @@ Toolbars should not be abused and not be populate with too many items, there are
 
 
 
-There are three types of toolbars used on Nomad apps:
+
 
 <img src="https://i.imgur.com/71Ir5w5.png" height="300"> 
+There are three types of toolbars used on Nomad apps, basing on importance the ranking is:
+1. Footer Toolbar -> allows quick access to the most used actions
+2. Header Toolbar -> lets the user browse through the application views, also contains the hamburger menu for the app Global Drawer and the Search action button
+3. Secondary Toolbar -> closely related to the current view, it is prescindible if there's not actions related to the current view, it could go either under the Header Toolbar or above the Footer Toolbar
 
 
 # Header Toolbar
