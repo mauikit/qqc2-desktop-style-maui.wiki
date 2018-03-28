@@ -15,9 +15,23 @@ Toolbars should not be abused and not be populate with too many items, there are
 
 There are three types of toolbars used on Nomad apps:
 
+<img src="https://i.imgur.com/71Ir5w5.png" height="300"> 
+
+
 # Header Toolbar
+![](https://i.imgur.com/sQ0uv8m.png)
+![](https://i.imgur.com/86MetDD.png)
 
 
+***
 
 # Footer Toolbar
+
+![](https://i.imgur.com/coftVCU.png)
+![](https://i.imgur.com/YE7dsUA.png)
+
+***
+
 # Secondary Toolbar
+![](https://i.imgur.com/PZkQoh4.png)
+![](https://i.imgur.com/D8kEsk6.png)
