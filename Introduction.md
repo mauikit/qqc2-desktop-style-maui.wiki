@@ -1,8 +1,8 @@
 # Basic Concepts
 
-Nomad HIG works with the Kirigami framework to build convergent applications by making use of its adaptive components.
+Nomad HIG works with the [Kirigami](https://api.kde.org/frameworks/kirigami/html/index.html) framework to build convergent applications by making use of its adaptive components.
 
-You could think of the application main content/views as a folding piece of paper in a horizontal layout, as shown in illustration below, where the views get folded when there's not enough space to fit them and can be swiped or stacked to access them.
+You could think of the application main content-views as a folding piece of paper in a horizontal layout, as shown in illustration below, where the views get folded when there's not enough space to fit them and can be either swiped or stacked to access them.
 
 ***
 
@@ -20,48 +20,66 @@ In the following documents each of those components will be described separately
 
 ## Primary Components
 
-A Nomad App bones are layout vertically, while the application contents are layout horizontally making use of the folding metaphor.
+A Nomad App structure is layout vertically, while the application contents are layout horizontally making use of the folding metaphor.
 
 The main structure is layout vertically making use of the following components:
 
 - Header Toolbar on top
 - Secondary Toolbar(s) under the header toolbar or above the footer toolbar
-- Application view content
+- Application view content on the center
 - Footer Toolbar on the bottom
+- Global Drawer on the left side
+- Contextual Drawer on the right side
 
-Those components are well defined and supported as properties both on QCC2 and Kirigami by making use of  ApplicationWindow, Page or Kirigami.Page.
+Those components are well defined and supported as properties both on QCC2 and Kirigami by making use of  ApplicationWindow, Page or Kirigami.Page, like this:
 
+![](https://doc.qt.io/qt-5.10/images/qtquickcontrols2-page-wireframe.png)
+
+
+The following demos the basic structure of a Nomad app:
 
 `
-ApplicationWindow
-{    
-    header: ToolBar
+   
+ /*Nomad app*/
+
+    import QtQuick 2.9
+
+    import QtQuick.Controls 2.2
+
+    import org.kde.kirigami 2.0 as Kirigami
+
+
+    Kirigami.ApplicationWindow
     {
-        position: ToolBar.Header
-    }
-
-    footer: ToolBar
-    {
-        position: ToolBar.Footer
-    }
-
-    Page
-    {
-        id: mainView
-
-        anchors.fill: parent
-
         header: ToolBar
         {
-            id: secondaryToolbar
-
             position: ToolBar.Header
         }
+
+        footer: ToolBar
+        {
+            position: ToolBar.Footer
+        }
+
+        Page
+        {
+            id: mainView
+
+            anchors.fill: parent
+
+            header: ToolBar
+            {
+                id: secondaryToolbar
+
+                position: ToolBar.Header
+            }
+        }
     }
-}
 
 `
 ***
+
+The following image illustrates the defined structure:
 
 
 ![](https://i.imgur.com/ytO9ccN.png)
