@@ -28,6 +28,9 @@ The main structure is layout vertically making use of the following components:
 - Secondary Toolbar(s) under the header toolbar or above the footer toolbar
 - Application view content on the center
 - Footer Toolbar on the bottom
+
+And horizontally we have the Drawers, which provide access to the application menus and actions:
+
 - Global Drawer on the left side
 - Contextual Drawer on the right side
 
@@ -35,6 +38,8 @@ Those components are well defined and supported as properties both on QCC2 and K
 
 ![](https://doc.qt.io/qt-5.10/images/qtquickcontrols2-page-wireframe.png)
 
+
+***
 
 The following demos the basic structure of a Nomad app:
 
