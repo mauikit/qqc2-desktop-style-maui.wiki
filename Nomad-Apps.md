@@ -27,3 +27,9 @@ Vvave is a new music platform that lets you organize and manage your local music
 
 ![VVAVE - Artists View](https://i.imgur.com/8hHjNuP.png)
 ![VVAVE - Playlists View](https://i.imgur.com/WAyfLUj.png)
+
+
+## Software Center
+### App store and package manager
+https://github.com/nomad-desktop/nx-software-center
+![](https://i.imgur.com/qp82YHQ.png)
